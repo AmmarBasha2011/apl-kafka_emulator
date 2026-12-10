@@ -1,20 +1,20 @@
 {
-  "name": "kafka_emulator",
-  "package": "kafka_emulator",
-  "version": "1.0.0",
-  "title": "مكتبة kafka_emulator للغة APL",
-  "description": "مكتبة kafka_emulator للغة APL. كلمات عربية للغة APL تلف حزمة kafka_emulator.",
-  "entry": "kafka_emulator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kafka_emulator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kafka_emulator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kafka_emulator"
+ "name": "kafka_emulator",
+ "package": "kafka_emulator",
+ "version": "1.0.0",
+ "title": "مكتبة kafka_emulator للغة APL",
+ "description": "محاكاة رسائل Kafka بأسماء عربية: قوالب الرسائل ودوال التواريخ.",
+ "entry": "kafka_emulator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kafka_emulator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kafka_emulator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kafka_emulator"
 }
